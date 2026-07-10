@@ -1,4 +1,4 @@
-# <img src="https://api.iconify.design/lucide:clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Team 4 — ThreeDOS Backend — Task Session 9
+# <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Team 4 — ThreeDOS Backend — Task Session 9
 
 ![Status](https://img.shields.io/badge/status-active-10b981?style=flat-square)
 ![Role](https://img.shields.io/badge/role-Backend_Team-8A2BE2?style=flat-square)
@@ -11,7 +11,7 @@ RESTful API for **Tech Accessories E-commerce** built by **Team 4 Backend**. Del
 
 ---
 
-## <img src="https://api.iconify.design/lucide:list-checks.svg?color=%238A2BE2" width="24" align="top" /> Backend Requirements
+## <img src="https://api.iconify.design/lucide/list-checks.svg?color=%238A2BE2" width="24" align="top" /> Backend Requirements
 
 ### 1. Authentication Module
 
@@ -75,7 +75,7 @@ The project must provide interactive API documentation.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:layers.svg?color=%238A2BE2" width="24" align="top" /> Tech Stack
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%238A2BE2" width="24" align="top" /> Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -90,7 +90,7 @@ The project must provide interactive API documentation.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Project Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Project Structure
 
 ```
 t4-3dos-backend-task9/
@@ -117,7 +117,7 @@ t4-3dos-backend-task9/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:terminal.svg?color=%238A2BE2" width="24" align="top" /> Quick Start
+## <img src="https://api.iconify.design/lucide/terminal.svg?color=%238A2BE2" width="24" align="top" /> Quick Start
 
 ### Prerequisites
 
@@ -159,24 +159,24 @@ REDIS_PORT=6379
 
 ---
 
-## <img src="https://api.iconify.design/lucide:route.svg?color=%238A2BE2" width="24" align="top" /> Development Roadmap
+## <img src="https://api.iconify.design/lucide/route.svg?color=%238A2BE2" width="24" align="top" /> Development Roadmap
 
 | Phase | Status | Description |
 |-------|--------|-------------|
-| 1 | <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | Project setup, migrations, seeders, models |
-| 2 | <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | Auth guard (JWT), enums, review fixes |
-| 3 | <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | AuthController (register, login, logout, me, refresh) & Password Reset UI |
-| 4 | <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | ProductController (CRUD, pagination, dynamic query filtration) |
-| 5 | <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | CartController (show, add, update, remove) |
-| 6 | <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | OrderController (transactional checkout, list, show, cancel) |
-| 7 | <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | AdminController (manage users, orders, dynamic status transitions) |
-| 8 | <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | Form request validation, policies, and gate authorizations |
-| 9 | <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | Redis caching layer (`CacheJsonResponse` middleware) |
-| 10 | <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | API docs (Scramble), E2E Tests, PDF/XLSX Report Generation |
+| 1 | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | Project setup, migrations, seeders, models |
+| 2 | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | Auth guard (JWT), enums, review fixes |
+| 3 | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | AuthController (register, login, logout, me, refresh) & Password Reset UI |
+| 4 | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | ProductController (CRUD, pagination, dynamic query filtration) |
+| 5 | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | CartController (show, add, update, remove) |
+| 6 | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | OrderController (transactional checkout, list, show, cancel) |
+| 7 | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | AdminController (manage users, orders, dynamic status transitions) |
+| 8 | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | Form request validation, policies, and gate authorizations |
+| 9 | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | Redis caching layer (`CacheJsonResponse` middleware) |
+| 10 | <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310B981" width="18" align="text-bottom" /> Completed | API docs (Scramble), E2E Tests, PDF/XLSX Report Generation |
 
 ---
 
-## <img src="https://api.iconify.design/lucide:sparkles.svg?color=%238A2BE2" width="24" align="top" /> Highlighted Features
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%238A2BE2" width="24" align="top" /> Highlighted Features
 
 - **Automated API Documentation**: Interactive, real-time OpenAPI docs available out-of-the-box via Dedoc Scramble.
 - **Advanced Caching Middleware**: Custom `cache.json` middleware intercepts, caches, and automatically resolves API responses via Redis.
@@ -187,7 +187,7 @@ REDIS_PORT=6379
 
 ---
 
-## <img src="https://api.iconify.design/lucide:users.svg?color=%238A2BE2" width="24" align="top" /> Team 4
+## <img src="https://api.iconify.design/lucide/users.svg?color=%238A2BE2" width="24" align="top" /> Team 4
 
 | Name | Role |
 |------|------|
@@ -202,7 +202,7 @@ REDIS_PORT=6379
 
 ---
 
-## <img src="https://api.iconify.design/lucide:building-2.svg?color=%238A2BE2" width="24" align="top" /> About ThreeDOS
+## <img src="https://api.iconify.design/lucide/building-2.svg?color=%238A2BE2" width="24" align="top" /> About ThreeDOS
 
 ThreeDOS is a student-run initiative that replicates the structure and expectations of a professional software company. Members are assigned to functional departments (backend, frontend, design, product) and deliver real work under real constraints. The goal is to close the gap between academic learning and industry readiness.
 
@@ -210,7 +210,7 @@ ThreeDOS is a student-run initiative that replicates the structure and expectati
 
 ---
 
-## <img src="https://api.iconify.design/lucide:user.svg?color=%238A2BE2" width="24" align="top" /> Author
+## <img src="https://api.iconify.design/lucide/user.svg?color=%238A2BE2" width="24" align="top" /> Author
 
 **Ahmed Elsayed**
 Team Leader — Backend Delegate @ ThreeDOS
